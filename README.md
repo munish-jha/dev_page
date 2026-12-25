@@ -15,6 +15,7 @@ Or without GitHub: run `npx vercel --prod` in this folder.
 | Developer website | `https://<your-site>.vercel.app` |
 | Tomewren privacy policy | `https://<your-site>.vercel.app/privacy/tomewren` |
 | Lockwren privacy policy | `https://<your-site>.vercel.app/privacy/lockwren` |
+| Coinwren privacy policy | `https://<your-site>.vercel.app/privacy/coinwren` |
 | RandPlayer privacy policy | `https://<your-site>.vercel.app/privacy/randplayer` |
 
 The addresses must not change once they are in Play Console. If an app starts handling data differently, change its page and the date.
