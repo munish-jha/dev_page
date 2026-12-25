@@ -22,8 +22,6 @@ nav a{display:inline-block;padding:10px 0;text-decoration:none;font-weight:550}n
 .scene{position:absolute;inset:auto 0 -1px;width:100%;height:80%}
 .sun{fill:var(--sun)}.h1{fill:var(--h1)}.h2{fill:var(--h2)}.h3{fill:var(--h3)}
 .wood{fill:light-dark(#5b3a20,#3a2716)}.leaf{fill:light-dark(#3b9379,#3f8f78)}.low{fill:light-dark(#1f6350,#2a6b59)}
-.body{fill:#fbf5e8}.belly{fill:#ecdcbd}.wing{fill:#c9762a}.beak{fill:#e08b2f}.eye{fill:#12352c}.glint{fill:#fff}
-.feather{fill:none;stroke:#f4a64e;stroke-width:1.3;stroke-linecap:round}.leg{fill:none;stroke:#b3661f;stroke-width:6;stroke-linecap:round}
 #wren{cursor:pointer}.hop{animation:hop .55s ease-out}@keyframes hop{0%,100%{transform:none}40%{transform:translateY(-46px)}80%{transform:translateY(4px)}}
 .work,.apps,.contact{padding-block:clamp(56px,8vw,104px)}
 .work{background:var(--deep);color:var(--cream);display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:40px 72px}
