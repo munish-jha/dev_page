@@ -19,7 +19,7 @@ nav a{display:inline-block;padding:10px 0;text-decoration:none;font-weight:550}n
 .actions{display:flex;flex-wrap:wrap;gap:12px}
 .button{background:var(--deep);color:var(--cream);padding:12px 24px;border-radius:999px;text-decoration:none;font-size:1rem;font-weight:600;border:2px solid var(--deep)}
 .plain{background:none;color:var(--ink);border-color:var(--ink)}.button:hover{translate:0 -1px}
-.scene{position:absolute;inset:auto 0 -1px;width:100%;height:80%}
+.scene{position:absolute;right:0;bottom:-1px;height:80%;aspect-ratio:1440/620;max-width:none;pointer-events:none}.hills{min-width:100%}#wren{pointer-events:auto}
 .sun{fill:var(--sun)}.h1{fill:var(--h1)}.h2{fill:var(--h2)}.h3{fill:var(--h3)}
 .wood{fill:light-dark(#5b3a20,#3a2716)}.leaf{fill:light-dark(#3b9379,#3f8f78)}.low{fill:light-dark(#1f6350,#2a6b59)}
 #wren{cursor:pointer}.hop{animation:hop .55s ease-out}@keyframes hop{0%,100%{transform:none}40%{transform:translateY(-46px)}80%{transform:translateY(4px)}}
