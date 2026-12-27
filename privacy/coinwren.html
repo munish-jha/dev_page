@@ -20,7 +20,10 @@
 <p>What you enter or import: accounts, transactions, bank statements you import, budgets, plans, loans, savings goals, money lent or borrowed with the names you enter, photos of receipts and your settings. A name, year of birth or gender is only used inside the app, and only if you enter it. The database is encrypted with AES-256 under a key held on your phone. Photos of receipts lie in the app’s own storage, which other apps can’t open.</p>
 <p>Coinwren is excluded from Android’s cloud backup and device transfer. Uninstalling it deletes the records.</p>
 <h2>Bank messages</h2>
-<p>This is off until you turn it on. Coinwren then reads SMS from banks and card issuers on your phone, takes the amount, account and payee from them, and suggests an entry. Personal messages and one-time codes are ignored. The text of a message isn’t kept unless you choose so. You can turn this off, or delete everything taken from messages, at any time. The app also works without it: you can paste or share a single message.</p>
+<p>This is off until you turn it on. Coinwren then reads SMS from banks and card issuers on your phone, takes the amount, account and payee from them, and suggests an entry. Personal messages and one-time codes are ignored. While a suggestion waits for you, the text of the message is stored encrypted on your phone so that you can check it. It is deleted when you save the entry, unless you choose to keep texts. If you ignore the suggestion, the text is deleted together with the list of what was read, after a year or the time you set. You can turn this off, or delete everything taken from messages, at any time. The app also works without it: you can paste or share a single message.</p>
+<h2>Payments from other apps</h2>
+<p>From version 0.8.0 on, Coinwren can also suggest entries from the notifications of payment and bank apps. This is off until you turn it on, choose the apps yourself and allow access to notifications in your phone’s settings. Android then hands Coinwren the notifications of all apps, because it has no smaller permission. Coinwren discards those of every app you didn’t choose without reading or storing them. Your app for SMS can’t be chosen.</p>
+<p>From the apps you chose it takes the amount, the payee or sender, the time and the name of the app. This happens on your phone and is sent to nobody. One-time codes are never kept. The text of a notification is stored and deleted in the same way as that of a bank message. Coinwren doesn’t answer, change or remove any notification. You can turn this off, take back the access, or delete what came from this source at any time.</p>
 <h2>Receipts</h2>
 <p>If you add a photo of a receipt, its text is recognised on your phone with Google’s ML Kit, which is part of the app. Neither the photo nor its text is sent to anyone.</p>
 <h2>Coinwren in your browser</h2>
@@ -38,6 +41,7 @@
 <h2>Permissions</h2>
 <ul>
 <li>SMS: only if you turn on reading bank messages.</li>
+<li>Access to notifications: only if you turn on payments from other apps. Used only for the apps you choose.</li>
 <li>Internet and nearby devices: only so that a browser in your own network can reach Coinwren while you have that turned on. Android has no smaller permission for this. Coinwren itself sends nothing to the internet. Versions before 0.8.0 don’t have these permissions.</li>
 <li>Camera: for the code that your browser shows, and to take photos of receipts with your camera app. Asked for when you first use it.</li>
 <li>Notifications: for bills, budgets, payments to review, and while Coinwren is open to your browser.</li>
