@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Open Coinwren</title>
+<meta name="description" content="Lets a browser into Coinwren on your phone.">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#f7bd6b" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0d211c" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body class="doc">
+<header><nav class="band"><a class="me" href="/">Munish Chandra Jha</a><span><a href="/privacy/coinwren">Privacy</a></span></nav>
+<div class="band title"><img src="/assets/coinwren.svg" alt="" width="84" height="84"><div><h1>Open Coinwren</h1><p>This code lets a browser see Coinwren on your phone.</p></div></div></header>
+<main class="band">
+<div id="ready" hidden>
+<p><a id="open" href="#"><strong>Open in Coinwren</strong></a></p>
+<p>Coinwren then asks whether to let the browser in. Only agree if you opened Coinwren in that browser yourself.</p>
+</div>
+<p id="none">This page needs the code that Coinwren shows in your computer’s browser. Scan it with your phone.</p>
+<h2>Nothing happens?</h2>
+<p>Coinwren has to be installed on this phone. You can <a href="https://play.google.com/store/apps/details?id=com.mcj130101.coinwren">get it on Google Play</a>. Or open Coinwren and scan the code there.</p>
+<p>The code stays on your phone: it isn’t sent to this website.</p>
+</main>
+<script>
+// The part after # never leaves the browser. Only the form that Coinwren makes is passed on (see PairLink in the app).
+function show() {
+  var id = location.hash.slice(1), ok = /^[A-Za-z0-9_-]{16,64}$/.test(id)
+  document.getElementById('ready').hidden = !ok
+  document.getElementById('none').hidden = ok
+  if (ok) document.getElementById('open').href = 'coinwren://link/' + id
+}
+show()
+addEventListener('hashchange', show)
+</script>
+</body>
+</html>

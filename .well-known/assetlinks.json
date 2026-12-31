@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.mcj130101.coinwren",
+      "sha256_cert_fingerprints": [
+        "1E:FC:27:D6:ED:42:47:9E:52:D2:78:6B:04:77:B4:14:E7:20:82:3F:1C:DF:81:FE:28:C4:B1:3A:34:AA:9E:F9"
+      ]
+    }
+  }
+]
