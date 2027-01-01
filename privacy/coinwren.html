@@ -12,7 +12,7 @@
 </head>
 <body class="doc">
 <header><nav class="band"><a class="me" href="../index.html">Munish Chandra Jha</a><span><a href="index.html">All policies</a></span></nav>
-<div class="band title"><img src="../assets/coinwren.svg" alt="" width="84" height="84"><div><h1>Coinwren privacy policy</h1><p>For Coinwren, an Android app by Munish Chandra Jha. In effect from 29 December 2026.</p></div></div></header>
+<div class="band title"><img src="../assets/coinwren.svg" alt="" width="84" height="84"><div><h1>Coinwren privacy policy</h1><p>For Coinwren, an Android app by Munish Chandra Jha. In effect from 1 January 2027.</p></div></div></header>
 <main class="band">
 <h2>In short</h2>
 <p>Coinwren keeps a record of your money on your phone. There is no account, no ads, no analytics and no server that collects anything, and the developer never receives your data. Your records leave the app only when you save or share a file, or open Coinwren in a browser that you let in yourself. Coinwren goes online by itself only if you connect your Gmail mailbox, and then only to Google.</p>
@@ -31,10 +31,17 @@
 <li>Your phone connects directly to Gmail, encrypted, about once an hour and when you open the app. It searches for emails of banks, card issuers and senders you add, and fetches only those. No server of the developer or of anyone else is involved.</li>
 <li>Coinwren takes the amount, account, payee, date and sender from them. Only the sentences about the payment are stored, encrypted, and deleted in the same way as the text of a bank message. It doesn’t change, mark, move, delete or send any email.</li>
 <li>You connect with an app password that you make in your Google account. Google gives such a password access to the whole mailbox; Coinwren uses it only as described here. It is kept encrypted on your phone with your address, and is never part of a backup.</li>
-<li>Emails are never used for advertising, never read by people, never sold or passed on, and never used to train models.</li>
+<li>Emails are never used for advertising, never read by people, never sold or passed on, and never used to train AI models of the developer or of anyone else. From version 0.16.0 on, Coinwren learns from your payments on your phone, as described under “What Coinwren learns from you”. That can include names of shops and payees found in emails.</li>
 <li>Disconnecting deletes the address and the app password from your phone. Remove the app password in your Google account as well. Entries you saved stay until you delete them.</li>
 </ul>
 <p>Without connecting, you can let Coinwren read Gmail’s notifications like those of any other app you choose. Nothing goes online for that.</p>
+<h2>What Coinwren learns from you</h2>
+<p>From version 0.16.0 on, Coinwren learns on your phone from what you recorded, to suggest the type, category and account of a new payment and to notice when several messages report the same payment. Nothing about this is sent to the developer or to anyone else.</p>
+<ul>
+<li>For suggestions it uses the names, amounts, accounts, types and categories of your records, and the names found in the messages, notifications and emails they came from. It works this out again from your records and keeps no separate copy.</li>
+<li>If you say that two reports are the same payment or not, it keeps your answer, what the two had in common, such as the same account, and which two names belong to one shop. This is stored encrypted on your phone with your records, and is part of a backup you make, which is encrypted with your password.</li>
+<li>“Delete everything from messages” in the app deletes these answers and the names taken from messages, notifications and emails. Your records stay, and suggestions go on being made from them.</li>
+</ul>
 <h2>Receipts</h2>
 <p>If you add a photo of a receipt, its text is recognised on your phone with Google’s ML Kit, which is part of the app. Neither the photo nor its text is sent to anyone.</p>
 <h2>Coinwren in your browser</h2>
